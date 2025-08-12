@@ -15,7 +15,7 @@ A rummy-themed memory match game built with plain PHP + vanilla JS. Flip rummy c
 - From the project root, run the built-in server:
 
 ```bash
-php -S localhost:8080 -t "memorycard game master"
+php -S localhost:8080 -t "Rummy-Match-Royale"
 ```
 
 Then visit `http://localhost:8080/index.php`.
